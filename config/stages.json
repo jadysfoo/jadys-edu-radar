@@ -1,0 +1,35 @@
+{
+  "preschool": [
+    "preschool",
+    "kindergarten",
+    "幼儿",
+    "幼兒",
+    "学前",
+    "學前",
+    "幼稚園"
+  ],
+  "primary": [
+    "elementary school",
+    "primary school",
+    "小学",
+    "小學",
+    "école primaire"
+  ],
+  "middle_school": [
+    "middle school",
+    "junior high",
+    "初中"
+  ],
+  "high_school": [
+    "high school",
+    "senior high",
+    "高中"
+  ],
+  "general": [
+    "all ages",
+    "all grades",
+    "全年龄",
+    "不限年级"
+  ],
+  "unknown": []
+}

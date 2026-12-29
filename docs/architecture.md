@@ -1,0 +1,9 @@
+# Architecture
+
+GitHub Search → serial candidate queue → repository metadata, README, tree, release → rule evidence → safety gate → score → immutable objects → manifest → private agent search. The GitHub numeric ID survives owner or name changes. Central jobs are the only writers. Clients fetch public JSON without authentication.
+
+Queries rotate through configuration, page by page. The first pass searches historical candidates. Later passes use per-query date watermarks; pushed and created windows rotate. Search windows overlap by a day. API result-window truncation is reported. A seen fingerprint covers accepted and rejected IDs. An unchanged discovery does not schedule another full content read. Daily refresh picks the oldest checks; weekly validation rotates through active and temporarily inaccessible records. A missing repository stays flagged until recheck. Rejected items have only ID, outcome, fingerprint and timestamps in scanner state.
+
+Successful bounded batches persist queue, cursor and reports together. Rate limits checkpoint completed work. An unhandled failure leaves the published manifest intact; the next job repeats the uncommitted batch. GitHub Actions serializes writers, and local writers acquire data/.scan-lock. After an abrupt process kill, confirm no scanner is running before removing that lock. Search requests and individual metadata fetches are serial, bounded and timed out. Retries honor Retry-After and reset times. No credential is logged.
+
+To extend a subject, edit config/subjects.json and config/topics.json. Adjust stage/type aliases in config. Publish matching skill vocabulary for offline natural-language convenience; hosts can pass new structured IDs immediately. Reclassify via weekly validation. Run the tests and schema checks before pushing.

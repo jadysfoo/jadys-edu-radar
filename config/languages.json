@@ -1,0 +1,26 @@
+{
+  "en": [
+    "content in English",
+    "English language edition"
+  ],
+  "zh": [
+    "简体中文版",
+    "繁體中文版",
+    "中文教材"
+  ],
+  "es": [
+    "en español"
+  ],
+  "fr": [
+    "en français"
+  ],
+  "de": [
+    "auf Deutsch"
+  ],
+  "ja": [
+    "日本語教材"
+  ],
+  "ko": [
+    "한국어 교재"
+  ]
+}

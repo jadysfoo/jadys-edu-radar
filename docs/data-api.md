@@ -1,0 +1,9 @@
+# Static data API v1
+
+Begin with [manifest.json](../data/manifest.json). All referenced paths are relative to data/. Version 1 supports skill 1.x. Read updated_at, last_successful_scan and total_resources. This count includes only active, publicly searchable records. Shards may retain temporarily unavailable records. Field definitions are in [the resource schema](../schemas/resource.schema.json).
+
+Select an appropriate facet from indexes. Its values reference ordered pages of up to 64 repository IDs. For a detail request, calculate the shard bucket as numeric ID modulo 256 and use manifest.shards[bucket]. Unconstrained queries use indexes.all. The engine compares every requested condition before returning a page. A filtered search may inspect many index entries, but only the result page enters the agent's context.
+
+statistics references all facet counts. recommendations contains daily, newest, trending and essential ID lists. latest_update references the last batch. history maps UTC timestamps to immutable reports. added_ids means first discovery in a published batch. today_added_ids aggregates first discoveries within the UTC day. updated_ids may include reclassifications or removals. A subscriber deduplicates report IDs since its private cursor. Scanner-only state is unnecessary for clients.
+
+Every referenced JSON object has its SHA-256 digest as filename. Validate bytes before parsing. Manifest replacement is atomic and Git publishes a complete commit. Pin one manifest during a read operation. The Python reader caches immutable objects and refreshes manifest using ETag. It identifies cached fallback data. When offline, only previously downloaded pages and shards are available. An incompatible schema, missing object or corrupt object must not be presented as current data.

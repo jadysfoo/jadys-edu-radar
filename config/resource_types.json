@@ -1,0 +1,169 @@
+{
+  "audio": [
+    "Audio",
+    "音频",
+    "音頻",
+    "listening audio",
+    "audio lessons",
+    "听力音频",
+    "音頻",
+    "音訊"
+  ],
+  "speech": [
+    "Speech",
+    "语音及发音训练",
+    "語音及發音訓練",
+    "pronunciation",
+    "read aloud"
+  ],
+  "video": [
+    "Video",
+    "教学视频",
+    "教學視頻",
+    "video lesson"
+  ],
+  "animation": [
+    "Animation",
+    "教学动画",
+    "教學動畫"
+  ],
+  "pdf": [
+    "PDF",
+    "PDF资料",
+    "PDF資料"
+  ],
+  "books": [
+    "Books",
+    "电子书",
+    "電子書",
+    "ebook"
+  ],
+  "storybooks": [
+    "Storybooks",
+    "儿童绘本",
+    "兒童繪本"
+  ],
+  "textbooks": [
+    "Textbooks",
+    "教材",
+    "教材",
+    "textbook"
+  ],
+  "flashcards": [
+    "Flashcards",
+    "学习卡片",
+    "學習卡片",
+    "flashcard"
+  ],
+  "worksheets": [
+    "Worksheets",
+    "练习册",
+    "練習冊",
+    "worksheet",
+    "练习题",
+    "學習單",
+    "練習題"
+  ],
+  "exams": [
+    "Exams",
+    "试卷",
+    "試卷",
+    "exam papers"
+  ],
+  "question_banks": [
+    "Question Banks",
+    "题库",
+    "題庫",
+    "question bank"
+  ],
+  "games": [
+    "Games",
+    "教育游戏",
+    "教育遊戲",
+    "educational game",
+    "math game",
+    "learning game",
+    "教育游戏",
+    "游戏",
+    "遊戲",
+    "games"
+  ],
+  "interactive": [
+    "Interactive",
+    "互动学习",
+    "互動學習",
+    "interactive",
+    "互动实验"
+  ],
+  "courses": [
+    "Courses",
+    "系统课程",
+    "系統課程",
+    "curriculum",
+    "course materials"
+  ],
+  "applications": [
+    "Applications",
+    "教育软件",
+    "教育軟件",
+    "educational software",
+    "educational app"
+  ],
+  "web_tools": [
+    "Web Tools",
+    "网页学习工具",
+    "網頁學習工具",
+    "web app"
+  ],
+  "ai_skills": [
+    "AI Skills",
+    "AI技能",
+    "AI技能",
+    "agent skill",
+    "SKILL.md"
+  ],
+  "ai_tutors": [
+    "AI Tutors",
+    "AI学习助手",
+    "AI學習助手"
+  ],
+  "datasets": [
+    "Datasets",
+    "教育数据集",
+    "教育數據集"
+  ],
+  "teaching_tools": [
+    "Teaching Tools",
+    "教学工具",
+    "教學工具",
+    "teacher tool"
+  ],
+  "lesson_plans": [
+    "Lesson Plans",
+    "教案",
+    "教案",
+    "lesson plan"
+  ],
+  "experiments": [
+    "Experiments",
+    "实验资源",
+    "實驗資源",
+    "experiment",
+    "互动实验",
+    "实验",
+    "實驗"
+  ],
+  "simulations": [
+    "Simulations",
+    "模拟工具",
+    "模擬工具",
+    "simulation",
+    "模拟实验"
+  ],
+  "learning_trackers": [
+    "Learning Trackers",
+    "学习进度管理工具",
+    "學習進度管理工具",
+    "learning tracker"
+  ]
+}

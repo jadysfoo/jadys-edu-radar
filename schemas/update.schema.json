@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "date": {
+      "type": "string"
+    },
+    "mode": {
+      "enum": [
+        "daily",
+        "weekly"
+      ]
+    },
+    "rate_limited": {
+      "type": "boolean"
+    },
+    "scan_complete": {
+      "type": "boolean"
+    },
+    "subjects": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "education_stages": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "api_remaining": {
+      "type": "object"
+    },
+    "checked": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "added": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "updated": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "unavailable": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "keywords_checked": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "new_candidates": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "review_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "pending": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "total_resources": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "api_requests": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "added_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "updated_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "unavailable_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "today_added_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "exceptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "timestamp",
+    "date",
+    "mode",
+    "rate_limited",
+    "scan_complete",
+    "subjects",
+    "education_stages",
+    "api_remaining",
+    "checked",
+    "added",
+    "updated",
+    "unavailable",
+    "keywords_checked",
+    "new_candidates",
+    "review_count",
+    "pending",
+    "total_resources",
+    "api_requests",
+    "added_ids",
+    "updated_ids",
+    "unavailable_ids",
+    "today_added_ids",
+    "recommendations",
+    "exceptions"
+  ]
+}

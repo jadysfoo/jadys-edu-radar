@@ -1,0 +1,53 @@
+name: Daily scan
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+    inputs:
+      candidates:
+        description: Maximum repositories to inspect
+        type: number
+        required: false
+        default: 160
+      queries:
+        description: Maximum search API pages
+        type: number
+        required: false
+        default: 12
+permissions:
+  contents: write
+concurrency:
+  group: edu-radar-catalog
+  cancel-in-progress: false
+jobs:
+  catalog:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pytest -q
+      - name: Inspect public metadata
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          QUERY_LIMIT: ${{ inputs.queries || 12 }}
+          REPO_LIMIT: ${{ inputs.candidates || 160 }}
+        run: python -m scanner.main daily --queries "$QUERY_LIMIT" --candidates "$REPO_LIMIT"
+      - run: python -m scanner.main validate
+      - name: Publish validated snapshot
+        run: |
+          python -m scanner.summary
+          git add -- data README.md README.zh-CN.md README.zh-TW.md
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh education catalog ($GITHUB_RUN_ID)"
+            git push
+          fi

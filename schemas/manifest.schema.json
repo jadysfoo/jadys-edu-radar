@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "skill_compatibility": {
+      "type": "string"
+    },
+    "data_version": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "last_successful_scan": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "total_resources": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "shards": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-z_/]+/[0-9a-f]{64}\\.json$"
+      }
+    },
+    "indexes": {
+      "type": "object"
+    },
+    "history": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-z_/]+/[0-9a-f]{64}\\.json$"
+      }
+    },
+    "integrity": {
+      "const": "sha256-filename"
+    },
+    "statistics": {
+      "type": "string",
+      "pattern": "^[a-z_/]+/[0-9a-f]{64}\\.json$"
+    },
+    "recommendations": {
+      "type": "string",
+      "pattern": "^[a-z_/]+/[0-9a-f]{64}\\.json$"
+    },
+    "latest_update": {
+      "type": "string",
+      "pattern": "^[a-z_/]+/[0-9a-f]{64}\\.json$"
+    },
+    "state": {
+      "type": "string",
+      "pattern": "^[a-z_/]+/[0-9a-f]{64}\\.json$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "skill_compatibility",
+    "data_version",
+    "updated_at",
+    "last_successful_scan",
+    "total_resources",
+    "shards",
+    "indexes",
+    "history",
+    "integrity",
+    "statistics",
+    "recommendations",
+    "latest_update",
+    "state"
+  ]
+}

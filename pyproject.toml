@@ -1,0 +1,11 @@
+[project]
+name = "jadys-edu-radar"
+version = "1.0.0"
+requires-python = ">=3.11"
+description = "Discover open education resources using public repository metadata"
+license = "MIT"
+dependencies = ["jsonschema>=4.22,<5"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

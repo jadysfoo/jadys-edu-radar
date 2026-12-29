@@ -1,0 +1,7 @@
+# Maintenance
+
+Inspect the default branch's data/manifest.json and latest_update after every run. Check checked, pending, added, updated, review_count, unavailable, rate_limited, exceptions and scan_complete. A successful batch may cover only part of the query library. For missing resources inspect the classifier evidence and scoped rights. Correct aliases or gates and use the weekly workflow to recompute evidence. To prioritize a submitted repository use a narrowly targeted search query. Regenerate packaged language aliases with python -m scanner.vocabulary when releasing the skill.
+
+When an Actions run fails, inspect the first failing step. A failed process never replaces the existing published catalog. Resolve transport, permissions or validation errors and dispatch again. The updater requires contents:write on the default branch. For branch protection that blocks its push, review and merge the data update using your repository's normal branch rules. Keep the default branch named main for the bundled public reader.
+
+Local verification uses python -m pytest -q and python -m scanner.main validate. Use separate data directories for experiments. Preserve existing reports and cursor state when moving an instance. Do not upload a private library, downloaded README bodies, environment files or tokens. To revoke access to a hazardous resource, exclude it and revalidate; older Git commits remain accessible.

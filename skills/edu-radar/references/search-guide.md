@@ -1,0 +1,9 @@
+# Search
+
+A script-capable host can run `python scripts/search.py "初中物理互动实验"` from the skill folder. For reliable natural-language handling, translate the whole request into filters first and pass JSON using `--filters`. Use `--local /path/to/data` offline. Use `--page 2` for the next eight. The helper returns short cards and the next-page flag. Use `--detail ID` for one full record. The vocabulary in assets supplies search aliases, including both Chinese scripts. Hosts can translate additional languages into the IDs.
+
+For “中国小学一年级10以内加减法，不要20以内的” use `{"subjects":["mathematics"],"grades":["1"],"education_stages":["primary"],"education_systems":["China"],"topics":["10以内加减法"],"exclude_terms":["20以内加减法"]}`. A Chinese-language request alone does not imply a China curriculum. “6岁儿童英语自然拼读” requires age 6 and the phonics knowledge point. A tool with unknown API requirements fails a no-API filter. Content language and programming language have separate fields.
+
+Lists within a facet mean any selected value; facets combine by intersection. All requested topics and free-text terms must match. Numeric fields are age, min_score and days since first discovery. Boolean usage keys include printable, direct_use, online_demo, api_required, paid_api_required, local_install and account_required. Build a second query only after naming the relaxed condition. Search extensions such as “free to use” or verified Muse compatibility require explicit upstream evidence; report unknown if the catalog cannot verify the requirement.
+
+Without Python, read only the narrowest applicable manifest index (subject, stage, grade, type, language or system). An index value is an ordered list of page paths. Resolve paths relative to data/. Page entries are GitHub ID strings. Fetch each needed shard from manifest.shards[str(int(id) % 256)], match by ID and apply all filters. Resume at the saved snapshot and page position. Use conversation context or private cache for repeat queries.

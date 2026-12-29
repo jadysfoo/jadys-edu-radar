@@ -1,0 +1,24 @@
+name: Report a software issue
+description: Report a software issue using public information only.
+body:
+  - type: markdown
+    attributes:
+      value: "Please omit personal information and secrets. Maintainers check suggestions before inclusion."
+  - type: input
+    id: field_1
+    attributes:
+      label: "Version and command"
+    validations:
+      required: true
+  - type: input
+    id: field_2
+    attributes:
+      label: "Expected and observed behavior"
+    validations:
+      required: true
+  - type: textarea
+    id: field_3
+    attributes:
+      label: "Reproduction without personal information"
+    validations:
+      required: false

@@ -1,0 +1,429 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[1-9][0-9]*$"
+    },
+    "schema_version": {
+      "const": "1.0"
+    },
+    "name": {
+      "type": "string"
+    },
+    "full_name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "object",
+      "properties": {
+        "original": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "original"
+      ]
+    },
+    "github_url": {
+      "type": "string",
+      "pattern": "^https://github[.]com/"
+    },
+    "owner": {
+      "type": "string"
+    },
+    "homepage_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "demo_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "age_min": {
+      "type": [
+        "null",
+        "integer"
+      ],
+      "minimum": 0,
+      "maximum": 100
+    },
+    "age_max": {
+      "type": [
+        "null",
+        "integer"
+      ],
+      "minimum": 0,
+      "maximum": 100
+    },
+    "difficulty": {
+      "type": "string"
+    },
+    "usage": {
+      "type": "object",
+      "properties": {
+        "direct_use": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "printable": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "online_demo": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "local_install": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "api_required": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "paid_api_required": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "account_required": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "parent_guidance": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "developer_only": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "direct_use",
+        "printable",
+        "online_demo",
+        "local_install",
+        "api_required",
+        "paid_api_required",
+        "account_required",
+        "parent_guidance",
+        "developer_only"
+      ]
+    },
+    "licenses": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "content": {
+          "type": "string"
+        },
+        "media": {
+          "type": "string"
+        },
+        "external_resources": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "content",
+        "media",
+        "external_resources"
+      ]
+    },
+    "quality": {
+      "type": "object",
+      "properties": {
+        "score": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "confidence": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        },
+        "reasons": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "required": [
+        "score",
+        "confidence",
+        "reasons"
+      ]
+    },
+    "safety": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "no_known_risk",
+            "parent_guidance",
+            "unverified",
+            "suspicious",
+            "blocked"
+          ]
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "status",
+        "warnings"
+      ]
+    },
+    "github_stats": {
+      "type": "object",
+      "properties": {
+        "stars": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "forks": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "open_issues": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "stars",
+        "forks",
+        "open_issues"
+      ]
+    },
+    "classification_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "field": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          },
+          "matched": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "field",
+          "value",
+          "matched"
+        ]
+      }
+    },
+    "latest_release": {
+      "type": "object"
+    },
+    "external_resources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "rights": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "url",
+          "source",
+          "rights"
+        ]
+      }
+    },
+    "status": {
+      "enum": [
+        "active",
+        "temporarily_unavailable"
+      ]
+    },
+    "subjects": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "education_stages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "grades": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "education_systems": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "resource_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "content_languages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "programming_languages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "learning_objectives": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "knowledge_points": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "prerequisites": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "discovered_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "last_checked_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "id",
+    "schema_version",
+    "name",
+    "full_name",
+    "description",
+    "github_url",
+    "owner",
+    "homepage_url",
+    "demo_url",
+    "age_min",
+    "age_max",
+    "difficulty",
+    "usage",
+    "licenses",
+    "quality",
+    "safety",
+    "github_stats",
+    "classification_evidence",
+    "latest_release",
+    "external_resources",
+    "status",
+    "subjects",
+    "topics",
+    "education_stages",
+    "grades",
+    "education_systems",
+    "resource_types",
+    "content_languages",
+    "programming_languages",
+    "learning_objectives",
+    "knowledge_points",
+    "prerequisites",
+    "tags",
+    "created_at",
+    "updated_at",
+    "discovered_at",
+    "last_checked_at"
+  ]
+}

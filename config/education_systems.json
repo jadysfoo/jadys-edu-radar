@@ -1,0 +1,48 @@
+{
+  "China": [
+    "中国课程",
+    "中国小学",
+    "中国初中",
+    "中国高中",
+    "人教版",
+    "义务教育",
+    "義務教育"
+  ],
+  "United States K-12": [
+    "common core",
+    "US K-12",
+    "NGSS"
+  ],
+  "United Kingdom": [
+    "national curriculum for england",
+    "GCSE"
+  ],
+  "Canada": [
+    "Canadian curriculum"
+  ],
+  "Australia": [
+    "Australian curriculum"
+  ],
+  "Singapore": [
+    "Singapore curriculum"
+  ],
+  "Japan": [
+    "学習指導要領"
+  ],
+  "International Baccalaureate": [
+    "international baccalaureate"
+  ],
+  "Cambridge": [
+    "Cambridge IGCSE"
+  ],
+  "Montessori": [
+    "montessori"
+  ],
+  "Homeschool": [
+    "homeschool"
+  ],
+  "General": [
+    "international curriculum"
+  ],
+  "Unknown": []
+}

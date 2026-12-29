@@ -1,0 +1,60 @@
+name: Submit an education resource
+description: Submit an education resource using public information only.
+body:
+  - type: markdown
+    attributes:
+      value: "Please omit personal information and secrets. Maintainers check suggestions before inclusion."
+  - type: input
+    id: field_1
+    attributes:
+      label: "GitHub repository URL"
+    validations:
+      required: true
+  - type: input
+    id: field_2
+    attributes:
+      label: "Resource name"
+    validations:
+      required: true
+  - type: textarea
+    id: field_3
+    attributes:
+      label: "Subjects"
+    validations:
+      required: false
+  - type: textarea
+    id: field_4
+    attributes:
+      label: "Age evidence"
+    validations:
+      required: false
+  - type: textarea
+    id: field_5
+    attributes:
+      label: "Grade and education system"
+    validations:
+      required: false
+  - type: textarea
+    id: field_6
+    attributes:
+      label: "Resource types"
+    validations:
+      required: false
+  - type: textarea
+    id: field_7
+    attributes:
+      label: "Recommendation reason and source"
+    validations:
+      required: false
+  - type: textarea
+    id: field_8
+    attributes:
+      label: "Code and content licenses"
+    validations:
+      required: false
+  - type: textarea
+    id: field_9
+    attributes:
+      label: "Other notes"
+    validations:
+      required: false

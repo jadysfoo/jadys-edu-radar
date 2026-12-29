@@ -1,0 +1,1445 @@
+{
+  "英语启蒙": {
+    "subject": "english",
+    "aliases": [
+      "英语启蒙",
+      "英語啓蒙"
+    ]
+  },
+  "自然拼读 Phonics": {
+    "subject": "english",
+    "aliases": [
+      "自然拼读 Phonics",
+      "自然拼讀 Phonics",
+      "phonics",
+      "自然拼读",
+      "自然拼讀"
+    ]
+  },
+  "字母认知": {
+    "subject": "english",
+    "aliases": [
+      "字母认知",
+      "字母認知"
+    ]
+  },
+  "音标": {
+    "subject": "english",
+    "aliases": [
+      "音标",
+      "音標"
+    ]
+  },
+  "高频词 Sight Words": {
+    "subject": "english",
+    "aliases": [
+      "高频词 Sight Words",
+      "高頻詞 Sight Words",
+      "高频词",
+      "高頻詞"
+    ]
+  },
+  "基础词汇": {
+    "subject": "english",
+    "aliases": [
+      "基础词汇",
+      "基礎詞彙",
+      "vocabulary"
+    ]
+  },
+  "英语听力": {
+    "subject": "english",
+    "aliases": [
+      "英语听力",
+      "英語聽力",
+      "English listening",
+      "listening comprehension"
+    ]
+  },
+  "英语口语": {
+    "subject": "english",
+    "aliases": [
+      "英语口语",
+      "英語口語"
+    ]
+  },
+  "英语发音": {
+    "subject": "english",
+    "aliases": [
+      "英语发音",
+      "英語發音",
+      "pronunciation"
+    ]
+  },
+  "英语跟读": {
+    "subject": "english",
+    "aliases": [
+      "英语跟读",
+      "英語跟讀"
+    ]
+  },
+  "英语语法": {
+    "subject": "english",
+    "aliases": [
+      "英语语法",
+      "英語語法"
+    ]
+  },
+  "英语阅读": {
+    "subject": "english",
+    "aliases": [
+      "英语阅读",
+      "英語閱讀"
+    ]
+  },
+  "英语写作": {
+    "subject": "english",
+    "aliases": [
+      "英语写作",
+      "英語寫作"
+    ]
+  },
+  "英语绘本": {
+    "subject": "english",
+    "aliases": [
+      "英语绘本",
+      "英語繪本"
+    ]
+  },
+  "英语故事": {
+    "subject": "english",
+    "aliases": [
+      "英语故事",
+      "英語故事"
+    ]
+  },
+  "ESL": {
+    "subject": "english",
+    "aliases": [
+      "ESL"
+    ]
+  },
+  "EFL": {
+    "subject": "english",
+    "aliases": [
+      "EFL"
+    ]
+  },
+  "英语互动游戏": {
+    "subject": "english",
+    "aliases": [
+      "英语互动游戏",
+      "英語互動遊戲"
+    ]
+  },
+  "英语分级阅读": {
+    "subject": "english",
+    "aliases": [
+      "英语分级阅读",
+      "英語分級閱讀"
+    ]
+  },
+  "汉语拼音": {
+    "subject": "chinese",
+    "aliases": [
+      "汉语拼音",
+      "漢語拼音",
+      "pinyin"
+    ]
+  },
+  "汉字认知": {
+    "subject": "chinese",
+    "aliases": [
+      "汉字认知",
+      "漢字認知",
+      "汉字识字",
+      "漢字識字",
+      "hanzi"
+    ]
+  },
+  "汉字笔顺": {
+    "subject": "chinese",
+    "aliases": [
+      "汉字笔顺",
+      "漢字筆順"
+    ]
+  },
+  "汉字书写": {
+    "subject": "chinese",
+    "aliases": [
+      "汉字书写",
+      "漢字書寫"
+    ]
+  },
+  "识字训练": {
+    "subject": "chinese",
+    "aliases": [
+      "识字训练",
+      "識字訓練"
+    ]
+  },
+  "词语学习": {
+    "subject": "chinese",
+    "aliases": [
+      "词语学习",
+      "詞語學習"
+    ]
+  },
+  "成语": {
+    "subject": "chinese",
+    "aliases": [
+      "成语",
+      "成語"
+    ]
+  },
+  "古诗词": {
+    "subject": "chinese",
+    "aliases": [
+      "古诗词",
+      "古詩詞"
+    ]
+  },
+  "文言文": {
+    "subject": "chinese",
+    "aliases": [
+      "文言文"
+    ]
+  },
+  "阅读理解": {
+    "subject": "chinese",
+    "aliases": [
+      "阅读理解",
+      "閱讀理解"
+    ]
+  },
+  "作文": {
+    "subject": "chinese",
+    "aliases": [
+      "作文"
+    ]
+  },
+  "普通话": {
+    "subject": "chinese",
+    "aliases": [
+      "普通话",
+      "普通話"
+    ]
+  },
+  "朗读": {
+    "subject": "chinese",
+    "aliases": [
+      "朗读",
+      "朗讀"
+    ]
+  },
+  "中国传统文化": {
+    "subject": "chinese",
+    "aliases": [
+      "中国传统文化",
+      "中國傳統文化"
+    ]
+  },
+  "国学启蒙": {
+    "subject": "chinese",
+    "aliases": [
+      "国学启蒙",
+      "國學啓蒙"
+    ]
+  },
+  "数字认知": {
+    "subject": "mathematics",
+    "aliases": [
+      "数字认知",
+      "數字認知"
+    ]
+  },
+  "数量比较": {
+    "subject": "mathematics",
+    "aliases": [
+      "数量比较",
+      "數量比較"
+    ]
+  },
+  "5以内加减法": {
+    "subject": "mathematics",
+    "aliases": [
+      "5以内加减法",
+      "5以內加減法",
+      "addition within 5",
+      "addition and subtraction within 5",
+      "sums to 5"
+    ]
+  },
+  "10以内加减法": {
+    "subject": "mathematics",
+    "aliases": [
+      "10以内加减法",
+      "10以內加減法",
+      "addition within 10",
+      "addition and subtraction within 10",
+      "sums to 10"
+    ]
+  },
+  "20以内加减法": {
+    "subject": "mathematics",
+    "aliases": [
+      "20以内加减法",
+      "20以內加減法",
+      "addition within 20",
+      "addition and subtraction within 20",
+      "sums to 20"
+    ]
+  },
+  "100以内加减法": {
+    "subject": "mathematics",
+    "aliases": [
+      "100以内加减法",
+      "100以內加減法",
+      "addition within 100",
+      "addition and subtraction within 100",
+      "sums to 100"
+    ]
+  },
+  "口算训练": {
+    "subject": "mathematics",
+    "aliases": [
+      "口算训练",
+      "口算訓練",
+      "mental arithmetic"
+    ]
+  },
+  "乘法口诀": {
+    "subject": "mathematics",
+    "aliases": [
+      "乘法口诀",
+      "乘法口訣"
+    ]
+  },
+  "乘除法": {
+    "subject": "mathematics",
+    "aliases": [
+      "乘除法"
+    ]
+  },
+  "分数": {
+    "subject": "mathematics",
+    "aliases": [
+      "分数",
+      "分數",
+      "fractions"
+    ]
+  },
+  "小数": {
+    "subject": "mathematics",
+    "aliases": [
+      "小数",
+      "小數"
+    ]
+  },
+  "百分数": {
+    "subject": "mathematics",
+    "aliases": [
+      "百分数",
+      "百分數"
+    ]
+  },
+  "应用题": {
+    "subject": "mathematics",
+    "aliases": [
+      "应用题",
+      "應用題"
+    ]
+  },
+  "数学思维": {
+    "subject": "mathematics",
+    "aliases": [
+      "数学思维",
+      "數學思維"
+    ]
+  },
+  "几何": {
+    "subject": "mathematics",
+    "aliases": [
+      "几何",
+      "幾何",
+      "geometry"
+    ]
+  },
+  "代数": {
+    "subject": "mathematics",
+    "aliases": [
+      "代数",
+      "代數",
+      "algebra"
+    ]
+  },
+  "函数": {
+    "subject": "mathematics",
+    "aliases": [
+      "函数",
+      "函數",
+      "functions",
+      "linear functions"
+    ]
+  },
+  "三角函数": {
+    "subject": "mathematics",
+    "aliases": [
+      "三角函数",
+      "三角函數"
+    ]
+  },
+  "概率": {
+    "subject": "mathematics",
+    "aliases": [
+      "概率"
+    ]
+  },
+  "统计": {
+    "subject": "mathematics",
+    "aliases": [
+      "统计",
+      "統計"
+    ]
+  },
+  "微积分启蒙": {
+    "subject": "mathematics",
+    "aliases": [
+      "微积分启蒙",
+      "微積分啓蒙"
+    ]
+  },
+  "数学竞赛": {
+    "subject": "mathematics",
+    "aliases": [
+      "数学竞赛",
+      "數學競賽"
+    ]
+  },
+  "数学可视化": {
+    "subject": "mathematics",
+    "aliases": [
+      "数学可视化",
+      "數學可視化"
+    ]
+  },
+  "数学互动游戏": {
+    "subject": "mathematics",
+    "aliases": [
+      "数学互动游戏",
+      "數學互動遊戲",
+      "math games"
+    ]
+  },
+  "自然科学": {
+    "subject": "science",
+    "aliases": [
+      "自然科学",
+      "自然科學"
+    ]
+  },
+  "科学启蒙": {
+    "subject": "science",
+    "aliases": [
+      "科学启蒙",
+      "科學啓蒙"
+    ]
+  },
+  "科普知识": {
+    "subject": "science",
+    "aliases": [
+      "科普知识",
+      "科普知識"
+    ]
+  },
+  "天文": {
+    "subject": "science",
+    "aliases": [
+      "天文"
+    ]
+  },
+  "地球科学": {
+    "subject": "science",
+    "aliases": [
+      "地球科学",
+      "地球科學"
+    ]
+  },
+  "环境科学": {
+    "subject": "science",
+    "aliases": [
+      "环境科学",
+      "環境科學"
+    ]
+  },
+  "科学实验": {
+    "subject": "science",
+    "aliases": [
+      "科学实验",
+      "科學實驗"
+    ]
+  },
+  "STEM": {
+    "subject": "science",
+    "aliases": [
+      "STEM"
+    ]
+  },
+  "STEAM": {
+    "subject": "science",
+    "aliases": [
+      "STEAM"
+    ]
+  },
+  "科学模拟": {
+    "subject": "science",
+    "aliases": [
+      "科学模拟",
+      "科學模擬"
+    ]
+  },
+  "力学": {
+    "subject": "physics",
+    "aliases": [
+      "力学",
+      "力學"
+    ]
+  },
+  "声学": {
+    "subject": "physics",
+    "aliases": [
+      "声学",
+      "聲學"
+    ]
+  },
+  "光学": {
+    "subject": "physics",
+    "aliases": [
+      "光学",
+      "光學"
+    ]
+  },
+  "热学": {
+    "subject": "physics",
+    "aliases": [
+      "热学",
+      "熱學"
+    ]
+  },
+  "电学": {
+    "subject": "physics",
+    "aliases": [
+      "电学",
+      "電學"
+    ]
+  },
+  "磁学": {
+    "subject": "physics",
+    "aliases": [
+      "磁学",
+      "磁學"
+    ]
+  },
+  "能量": {
+    "subject": "physics",
+    "aliases": [
+      "能量"
+    ]
+  },
+  "物理公式": {
+    "subject": "physics",
+    "aliases": [
+      "物理公式"
+    ]
+  },
+  "物理实验": {
+    "subject": "physics",
+    "aliases": [
+      "物理实验",
+      "物理實驗",
+      "physics experiment",
+      "physics lab"
+    ]
+  },
+  "物理可视化": {
+    "subject": "physics",
+    "aliases": [
+      "物理可视化",
+      "物理可視化"
+    ]
+  },
+  "物理模拟": {
+    "subject": "physics",
+    "aliases": [
+      "物理模拟",
+      "物理模擬",
+      "physics simulation"
+    ]
+  },
+  "化学启蒙": {
+    "subject": "chemistry",
+    "aliases": [
+      "化学启蒙",
+      "化學啓蒙"
+    ]
+  },
+  "元素周期表": {
+    "subject": "chemistry",
+    "aliases": [
+      "元素周期表",
+      "元素週期表",
+      "periodic table"
+    ]
+  },
+  "原子": {
+    "subject": "chemistry",
+    "aliases": [
+      "原子"
+    ]
+  },
+  "分子": {
+    "subject": "chemistry",
+    "aliases": [
+      "分子"
+    ]
+  },
+  "化学反应": {
+    "subject": "chemistry",
+    "aliases": [
+      "化学反应",
+      "化學反應"
+    ]
+  },
+  "化学方程式": {
+    "subject": "chemistry",
+    "aliases": [
+      "化学方程式",
+      "化學方程式"
+    ]
+  },
+  "化学实验": {
+    "subject": "chemistry",
+    "aliases": [
+      "化学实验",
+      "化學實驗"
+    ]
+  },
+  "化学结构": {
+    "subject": "chemistry",
+    "aliases": [
+      "化学结构",
+      "化學結構"
+    ]
+  },
+  "化学模拟": {
+    "subject": "chemistry",
+    "aliases": [
+      "化学模拟",
+      "化學模擬"
+    ]
+  },
+  "动物": {
+    "subject": "biology",
+    "aliases": [
+      "动物",
+      "動物"
+    ]
+  },
+  "植物": {
+    "subject": "biology",
+    "aliases": [
+      "植物"
+    ]
+  },
+  "人体": {
+    "subject": "biology",
+    "aliases": [
+      "人体",
+      "人體"
+    ]
+  },
+  "细胞": {
+    "subject": "biology",
+    "aliases": [
+      "细胞",
+      "細胞"
+    ]
+  },
+  "遗传": {
+    "subject": "biology",
+    "aliases": [
+      "遗传",
+      "遺傳"
+    ]
+  },
+  "微生物": {
+    "subject": "biology",
+    "aliases": [
+      "微生物"
+    ]
+  },
+  "生态系统": {
+    "subject": "biology",
+    "aliases": [
+      "生态系统",
+      "生態系統"
+    ]
+  },
+  "生物实验": {
+    "subject": "biology",
+    "aliases": [
+      "生物实验",
+      "生物實驗"
+    ]
+  },
+  "中国历史": {
+    "subject": "history",
+    "aliases": [
+      "中国历史",
+      "中國歷史"
+    ]
+  },
+  "世界历史": {
+    "subject": "history",
+    "aliases": [
+      "世界历史",
+      "世界歷史"
+    ]
+  },
+  "历史人物": {
+    "subject": "history",
+    "aliases": [
+      "历史人物",
+      "歷史人物"
+    ]
+  },
+  "历史事件": {
+    "subject": "history",
+    "aliases": [
+      "历史事件",
+      "歷史事件"
+    ]
+  },
+  "历史时间轴": {
+    "subject": "history",
+    "aliases": [
+      "历史时间轴",
+      "歷史時間軸"
+    ]
+  },
+  "历史地图": {
+    "subject": "history",
+    "aliases": [
+      "历史地图",
+      "歷史地圖"
+    ]
+  },
+  "文明发展": {
+    "subject": "history",
+    "aliases": [
+      "文明发展",
+      "文明發展"
+    ]
+  },
+  "中国地理": {
+    "subject": "geography",
+    "aliases": [
+      "中国地理",
+      "中國地理"
+    ]
+  },
+  "世界地理": {
+    "subject": "geography",
+    "aliases": [
+      "世界地理"
+    ]
+  },
+  "国家与地区": {
+    "subject": "geography",
+    "aliases": [
+      "国家与地区",
+      "國家與地區"
+    ]
+  },
+  "地图认知": {
+    "subject": "geography",
+    "aliases": [
+      "地图认知",
+      "地圖認知"
+    ]
+  },
+  "地球": {
+    "subject": "geography",
+    "aliases": [
+      "地球"
+    ]
+  },
+  "气候": {
+    "subject": "geography",
+    "aliases": [
+      "气候",
+      "氣候"
+    ]
+  },
+  "地形": {
+    "subject": "geography",
+    "aliases": [
+      "地形"
+    ]
+  },
+  "地理可视化": {
+    "subject": "geography",
+    "aliases": [
+      "地理可视化",
+      "地理可視化"
+    ]
+  },
+  "Scratch": {
+    "subject": "coding",
+    "aliases": [
+      "Scratch"
+    ]
+  },
+  "Blockly": {
+    "subject": "coding",
+    "aliases": [
+      "Blockly"
+    ]
+  },
+  "Python": {
+    "subject": "coding",
+    "aliases": [
+      "Python"
+    ]
+  },
+  "JavaScript": {
+    "subject": "coding",
+    "aliases": [
+      "JavaScript"
+    ]
+  },
+  "HTML": {
+    "subject": "coding",
+    "aliases": [
+      "HTML"
+    ]
+  },
+  "CSS": {
+    "subject": "coding",
+    "aliases": [
+      "CSS"
+    ]
+  },
+  "算法启蒙": {
+    "subject": "coding",
+    "aliases": [
+      "算法启蒙",
+      "算法啓蒙"
+    ]
+  },
+  "计算机基础": {
+    "subject": "coding",
+    "aliases": [
+      "计算机基础",
+      "計算機基礎"
+    ]
+  },
+  "游戏编程": {
+    "subject": "coding",
+    "aliases": [
+      "游戏编程",
+      "遊戲編程"
+    ]
+  },
+  "儿童编程": {
+    "subject": "coding",
+    "aliases": [
+      "儿童编程",
+      "兒童編程",
+      "coding for kids"
+    ]
+  },
+  "机器人编程": {
+    "subject": "coding",
+    "aliases": [
+      "机器人编程",
+      "機器人編程"
+    ]
+  },
+  "AI启蒙": {
+    "subject": "ai",
+    "aliases": [
+      "AI启蒙",
+      "AI啓蒙"
+    ]
+  },
+  "AI基础知识": {
+    "subject": "ai",
+    "aliases": [
+      "AI基础知识",
+      "AI基礎知識"
+    ]
+  },
+  "机器学习启蒙": {
+    "subject": "ai",
+    "aliases": [
+      "机器学习启蒙",
+      "機器學習啓蒙"
+    ]
+  },
+  "AI创意工具": {
+    "subject": "ai",
+    "aliases": [
+      "AI创意工具",
+      "AI創意工具"
+    ]
+  },
+  "AI学习助手": {
+    "subject": "ai",
+    "aliases": [
+      "AI学习助手",
+      "AI學習助手"
+    ]
+  },
+  "AI教育 Skills": {
+    "subject": "ai",
+    "aliases": [
+      "AI教育 Skills",
+      "AI教育",
+      "AI教育"
+    ]
+  },
+  "AI机器人": {
+    "subject": "ai",
+    "aliases": [
+      "AI机器人",
+      "AI機器人"
+    ]
+  },
+  "AI素养": {
+    "subject": "ai",
+    "aliases": [
+      "AI素养",
+      "AI素養"
+    ]
+  },
+  "AI安全教育": {
+    "subject": "ai",
+    "aliases": [
+      "AI安全教育"
+    ]
+  },
+  "绘画": {
+    "subject": "art",
+    "aliases": [
+      "绘画",
+      "繪畫",
+      "drawing"
+    ]
+  },
+  "色彩": {
+    "subject": "art",
+    "aliases": [
+      "色彩"
+    ]
+  },
+  "手工": {
+    "subject": "art",
+    "aliases": [
+      "手工"
+    ]
+  },
+  "创意设计": {
+    "subject": "art",
+    "aliases": [
+      "创意设计",
+      "創意設計"
+    ]
+  },
+  "平面设计启蒙": {
+    "subject": "art",
+    "aliases": [
+      "平面设计启蒙",
+      "平面設計啓蒙"
+    ]
+  },
+  "美术欣赏": {
+    "subject": "art",
+    "aliases": [
+      "美术欣赏",
+      "美術欣賞"
+    ]
+  },
+  "数字艺术": {
+    "subject": "art",
+    "aliases": [
+      "数字艺术",
+      "數字藝術"
+    ]
+  },
+  "摄影启蒙": {
+    "subject": "art",
+    "aliases": [
+      "摄影启蒙",
+      "攝影啓蒙"
+    ]
+  },
+  "视觉艺术": {
+    "subject": "art",
+    "aliases": [
+      "视觉艺术",
+      "視覺藝術"
+    ]
+  },
+  "音乐启蒙": {
+    "subject": "music",
+    "aliases": [
+      "音乐启蒙",
+      "音樂啓蒙"
+    ]
+  },
+  "乐理": {
+    "subject": "music",
+    "aliases": [
+      "乐理",
+      "樂理"
+    ]
+  },
+  "识谱": {
+    "subject": "music",
+    "aliases": [
+      "识谱",
+      "識譜"
+    ]
+  },
+  "节奏": {
+    "subject": "music",
+    "aliases": [
+      "节奏",
+      "節奏",
+      "rhythm"
+    ]
+  },
+  "钢琴": {
+    "subject": "music",
+    "aliases": [
+      "钢琴",
+      "鋼琴"
+    ]
+  },
+  "吉他": {
+    "subject": "music",
+    "aliases": [
+      "吉他"
+    ]
+  },
+  "乐器学习": {
+    "subject": "music",
+    "aliases": [
+      "乐器学习",
+      "樂器學習"
+    ]
+  },
+  "音乐互动工具": {
+    "subject": "music",
+    "aliases": [
+      "音乐互动工具",
+      "音樂互動工具"
+    ]
+  },
+  "逻辑推理": {
+    "subject": "logic",
+    "aliases": [
+      "逻辑推理",
+      "邏輯推理"
+    ]
+  },
+  "益智游戏": {
+    "subject": "logic",
+    "aliases": [
+      "益智游戏",
+      "益智遊戲"
+    ]
+  },
+  "数独": {
+    "subject": "logic",
+    "aliases": [
+      "数独",
+      "數獨",
+      "sudoku"
+    ]
+  },
+  "拼图": {
+    "subject": "logic",
+    "aliases": [
+      "拼图",
+      "拼圖"
+    ]
+  },
+  "记忆训练": {
+    "subject": "logic",
+    "aliases": [
+      "记忆训练",
+      "記憶訓練"
+    ]
+  },
+  "空间思维": {
+    "subject": "logic",
+    "aliases": [
+      "空间思维",
+      "空間思維"
+    ]
+  },
+  "专注力练习": {
+    "subject": "logic",
+    "aliases": [
+      "专注力练习",
+      "專注力練習"
+    ]
+  },
+  "批判性思维": {
+    "subject": "logic",
+    "aliases": [
+      "批判性思维",
+      "批判性思維"
+    ]
+  },
+  "创造性思维": {
+    "subject": "logic",
+    "aliases": [
+      "创造性思维",
+      "創造性思維"
+    ]
+  },
+  "日语": {
+    "subject": "languages",
+    "aliases": [
+      "日语",
+      "日語"
+    ]
+  },
+  "韩语": {
+    "subject": "languages",
+    "aliases": [
+      "韩语",
+      "韓語"
+    ]
+  },
+  "法语": {
+    "subject": "languages",
+    "aliases": [
+      "法语",
+      "法語"
+    ]
+  },
+  "德语": {
+    "subject": "languages",
+    "aliases": [
+      "德语",
+      "德語"
+    ]
+  },
+  "西班牙语": {
+    "subject": "languages",
+    "aliases": [
+      "西班牙语",
+      "西班牙語"
+    ]
+  },
+  "俄语": {
+    "subject": "languages",
+    "aliases": [
+      "俄语",
+      "俄語"
+    ]
+  },
+  "阿拉伯语": {
+    "subject": "languages",
+    "aliases": [
+      "阿拉伯语",
+      "阿拉伯語"
+    ]
+  },
+  "葡萄牙语": {
+    "subject": "languages",
+    "aliases": [
+      "葡萄牙语",
+      "葡萄牙語"
+    ]
+  },
+  "其他语言": {
+    "subject": "languages",
+    "aliases": [
+      "其他语言",
+      "其他語言"
+    ]
+  },
+  "时间管理": {
+    "subject": "life_skills",
+    "aliases": [
+      "时间管理",
+      "時間管理"
+    ]
+  },
+  "生活常识": {
+    "subject": "life_skills",
+    "aliases": [
+      "生活常识",
+      "生活常識"
+    ]
+  },
+  "安全教育": {
+    "subject": "life_skills",
+    "aliases": [
+      "安全教育"
+    ]
+  },
+  "财商启蒙": {
+    "subject": "life_skills",
+    "aliases": [
+      "财商启蒙",
+      "財商啓蒙"
+    ]
+  },
+  "环境保护": {
+    "subject": "life_skills",
+    "aliases": [
+      "环境保护",
+      "環境保護"
+    ]
+  },
+  "社交能力": {
+    "subject": "life_skills",
+    "aliases": [
+      "社交能力"
+    ]
+  },
+  "情绪认知": {
+    "subject": "life_skills",
+    "aliases": [
+      "情绪认知",
+      "情緒認知"
+    ]
+  },
+  "健康知识": {
+    "subject": "life_skills",
+    "aliases": [
+      "健康知识",
+      "健康知識"
+    ]
+  },
+  "交通安全": {
+    "subject": "life_skills",
+    "aliases": [
+      "交通安全"
+    ]
+  },
+  "网络安全": {
+    "subject": "life_skills",
+    "aliases": [
+      "网络安全",
+      "網絡安全"
+    ]
+  },
+  "媒介素养": {
+    "subject": "life_skills",
+    "aliases": [
+      "媒介素养",
+      "媒介素養"
+    ]
+  },
+  "体育知识": {
+    "subject": "physical_education",
+    "aliases": [
+      "体育知识",
+      "體育知識"
+    ]
+  },
+  "运动启蒙": {
+    "subject": "physical_education",
+    "aliases": [
+      "运动启蒙",
+      "運動啓蒙"
+    ]
+  },
+  "儿童运动": {
+    "subject": "physical_education",
+    "aliases": [
+      "儿童运动",
+      "兒童運動"
+    ]
+  },
+  "体育教学资源": {
+    "subject": "physical_education",
+    "aliases": [
+      "体育教学资源",
+      "體育教學資源"
+    ]
+  },
+  "运动科学": {
+    "subject": "physical_education",
+    "aliases": [
+      "运动科学",
+      "運動科學"
+    ]
+  },
+  "综合教材": {
+    "subject": "general_education",
+    "aliases": [
+      "综合教材",
+      "綜合教材"
+    ]
+  },
+  "全学科课程": {
+    "subject": "general_education",
+    "aliases": [
+      "全学科课程",
+      "全學科課程"
+    ]
+  },
+  "家庭教育": {
+    "subject": "general_education",
+    "aliases": [
+      "家庭教育"
+    ]
+  },
+  "Homeschool": {
+    "subject": "general_education",
+    "aliases": [
+      "Homeschool"
+    ]
+  },
+  "K-12教育": {
+    "subject": "general_education",
+    "aliases": [
+      "K-12教育"
+    ]
+  },
+  "开放教育资源 OER": {
+    "subject": "general_education",
+    "aliases": [
+      "开放教育资源 OER",
+      "開放教育資源 OER",
+      "开放教育资源",
+      "開放教育資源"
+    ]
+  },
+  "国际教育课程": {
+    "subject": "general_education",
+    "aliases": [
+      "国际教育课程",
+      "國際教育課程"
+    ]
+  },
+  "教案": {
+    "subject": "teaching",
+    "aliases": [
+      "教案"
+    ]
+  },
+  "教学课件": {
+    "subject": "teaching",
+    "aliases": [
+      "教学课件",
+      "教學課件"
+    ]
+  },
+  "课堂活动": {
+    "subject": "teaching",
+    "aliases": [
+      "课堂活动",
+      "課堂活動"
+    ]
+  },
+  "试卷": {
+    "subject": "teaching",
+    "aliases": [
+      "试卷",
+      "試卷"
+    ]
+  },
+  "题库": {
+    "subject": "teaching",
+    "aliases": [
+      "题库",
+      "題庫"
+    ]
+  },
+  "教学管理工具": {
+    "subject": "teaching",
+    "aliases": [
+      "教学管理工具",
+      "教學管理工具"
+    ]
+  },
+  "教学评价": {
+    "subject": "teaching",
+    "aliases": [
+      "教学评价",
+      "教學評價"
+    ]
+  },
+  "课程设计": {
+    "subject": "teaching",
+    "aliases": [
+      "课程设计",
+      "課程設計"
+    ]
+  },
+  "教师AI助手": {
+    "subject": "teaching",
+    "aliases": [
+      "教师AI助手",
+      "教師AI助手"
+    ]
+  },
+  "无障碍学习": {
+    "subject": "accessible_education",
+    "aliases": [
+      "无障碍学习",
+      "無障礙學習"
+    ]
+  },
+  "阅读辅助": {
+    "subject": "accessible_education",
+    "aliases": [
+      "阅读辅助",
+      "閱讀輔助"
+    ]
+  },
+  "语音辅助": {
+    "subject": "accessible_education",
+    "aliases": [
+      "语音辅助",
+      "語音輔助"
+    ]
+  },
+  "听觉辅助": {
+    "subject": "accessible_education",
+    "aliases": [
+      "听觉辅助",
+      "聽覺輔助"
+    ]
+  },
+  "视觉辅助": {
+    "subject": "accessible_education",
+    "aliases": [
+      "视觉辅助",
+      "視覺輔助"
+    ]
+  },
+  "个性化学习辅助": {
+    "subject": "accessible_education",
+    "aliases": [
+      "个性化学习辅助",
+      "個性化學習輔助"
+    ]
+  },
+  "特殊教育教学资源": {
+    "subject": "accessible_education",
+    "aliases": [
+      "特殊教育教学资源",
+      "特殊教育教學資源"
+    ]
+  }
+}

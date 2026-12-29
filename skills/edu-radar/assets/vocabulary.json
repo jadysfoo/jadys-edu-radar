@@ -1,0 +1,1579 @@
+{
+  "education_stages": {
+    "preschool": [
+      "preschool",
+      "kindergarten",
+      "幼儿",
+      "幼兒",
+      "学前",
+      "學前",
+      "幼稚園"
+    ],
+    "primary": [
+      "elementary school",
+      "primary school",
+      "小学",
+      "小學",
+      "école primaire"
+    ],
+    "middle_school": [
+      "middle school",
+      "junior high",
+      "初中"
+    ],
+    "high_school": [
+      "high school",
+      "senior high",
+      "高中"
+    ],
+    "general": [
+      "all ages",
+      "all grades",
+      "全年龄",
+      "不限年级"
+    ],
+    "unknown": []
+  },
+  "grades": {
+    "early_learning": [
+      "幼儿启蒙",
+      "幼兒啟蒙"
+    ],
+    "kindergarten": [
+      "kindergarten",
+      "幼儿园",
+      "幼兒園"
+    ],
+    "pre_k": [
+      "pre-k",
+      "学前班",
+      "學前班"
+    ],
+    "unrestricted": [
+      "all grades",
+      "不限年级"
+    ],
+    "unknown": [],
+    "1": [
+      "grade 1",
+      "grade-1",
+      "小学一年级",
+      "小學一年級"
+    ],
+    "2": [
+      "grade 2",
+      "grade-2",
+      "小学二年级",
+      "小學二年級"
+    ],
+    "3": [
+      "grade 3",
+      "grade-3",
+      "小学三年级",
+      "小學三年級"
+    ],
+    "4": [
+      "grade 4",
+      "grade-4",
+      "小学四年级",
+      "小學四年級"
+    ],
+    "5": [
+      "grade 5",
+      "grade-5",
+      "小学五年级",
+      "小學五年級"
+    ],
+    "6": [
+      "grade 6",
+      "grade-6",
+      "小学六年级",
+      "小學六年級"
+    ],
+    "7": [
+      "grade 7",
+      "grade-7",
+      "初中一年级",
+      "初中一年級"
+    ],
+    "8": [
+      "grade 8",
+      "grade-8",
+      "初中二年级",
+      "初中二年級"
+    ],
+    "9": [
+      "grade 9",
+      "grade-9",
+      "初中三年级",
+      "初中三年級"
+    ],
+    "10": [
+      "grade 10",
+      "grade-10",
+      "高中一年级",
+      "高中一年級"
+    ],
+    "11": [
+      "grade 11",
+      "grade-11",
+      "高中二年级",
+      "高中二年級"
+    ],
+    "12": [
+      "grade 12",
+      "grade-12",
+      "高中三年级",
+      "高中三年級"
+    ]
+  },
+  "resource_types": {
+    "audio": [
+      "Audio",
+      "音频",
+      "音頻",
+      "listening audio",
+      "audio lessons",
+      "听力音频",
+      "音頻",
+      "音訊"
+    ],
+    "speech": [
+      "Speech",
+      "语音及发音训练",
+      "語音及發音訓練",
+      "pronunciation",
+      "read aloud"
+    ],
+    "video": [
+      "Video",
+      "教学视频",
+      "教學視頻",
+      "video lesson"
+    ],
+    "animation": [
+      "Animation",
+      "教学动画",
+      "教學動畫"
+    ],
+    "pdf": [
+      "PDF",
+      "PDF资料",
+      "PDF資料"
+    ],
+    "books": [
+      "Books",
+      "电子书",
+      "電子書",
+      "ebook"
+    ],
+    "storybooks": [
+      "Storybooks",
+      "儿童绘本",
+      "兒童繪本"
+    ],
+    "textbooks": [
+      "Textbooks",
+      "教材",
+      "教材",
+      "textbook"
+    ],
+    "flashcards": [
+      "Flashcards",
+      "学习卡片",
+      "學習卡片",
+      "flashcard"
+    ],
+    "worksheets": [
+      "Worksheets",
+      "练习册",
+      "練習冊",
+      "worksheet",
+      "练习题",
+      "學習單",
+      "練習題"
+    ],
+    "exams": [
+      "Exams",
+      "试卷",
+      "試卷",
+      "exam papers"
+    ],
+    "question_banks": [
+      "Question Banks",
+      "题库",
+      "題庫",
+      "question bank"
+    ],
+    "games": [
+      "Games",
+      "教育游戏",
+      "教育遊戲",
+      "educational game",
+      "math game",
+      "learning game",
+      "教育游戏",
+      "游戏",
+      "遊戲",
+      "games"
+    ],
+    "interactive": [
+      "Interactive",
+      "互动学习",
+      "互動學習",
+      "interactive",
+      "互动实验"
+    ],
+    "courses": [
+      "Courses",
+      "系统课程",
+      "系統課程",
+      "curriculum",
+      "course materials"
+    ],
+    "applications": [
+      "Applications",
+      "教育软件",
+      "教育軟件",
+      "educational software",
+      "educational app"
+    ],
+    "web_tools": [
+      "Web Tools",
+      "网页学习工具",
+      "網頁學習工具",
+      "web app"
+    ],
+    "ai_skills": [
+      "AI Skills",
+      "AI技能",
+      "AI技能",
+      "agent skill",
+      "SKILL.md"
+    ],
+    "ai_tutors": [
+      "AI Tutors",
+      "AI学习助手",
+      "AI學習助手"
+    ],
+    "datasets": [
+      "Datasets",
+      "教育数据集",
+      "教育數據集"
+    ],
+    "teaching_tools": [
+      "Teaching Tools",
+      "教学工具",
+      "教學工具",
+      "teacher tool"
+    ],
+    "lesson_plans": [
+      "Lesson Plans",
+      "教案",
+      "教案",
+      "lesson plan"
+    ],
+    "experiments": [
+      "Experiments",
+      "实验资源",
+      "實驗資源",
+      "experiment",
+      "互动实验",
+      "实验",
+      "實驗"
+    ],
+    "simulations": [
+      "Simulations",
+      "模拟工具",
+      "模擬工具",
+      "simulation",
+      "模拟实验"
+    ],
+    "learning_trackers": [
+      "Learning Trackers",
+      "学习进度管理工具",
+      "學習進度管理工具",
+      "learning tracker"
+    ]
+  },
+  "education_systems": {
+    "China": [
+      "中国课程",
+      "中国小学",
+      "中国初中",
+      "中国高中",
+      "人教版",
+      "义务教育",
+      "義務教育",
+      "中国",
+      "中國"
+    ],
+    "United States K-12": [
+      "common core",
+      "US K-12",
+      "NGSS"
+    ],
+    "United Kingdom": [
+      "national curriculum for england",
+      "GCSE"
+    ],
+    "Canada": [
+      "Canadian curriculum"
+    ],
+    "Australia": [
+      "Australian curriculum"
+    ],
+    "Singapore": [
+      "Singapore curriculum"
+    ],
+    "Japan": [
+      "学習指導要領"
+    ],
+    "International Baccalaureate": [
+      "international baccalaureate"
+    ],
+    "Cambridge": [
+      "Cambridge IGCSE"
+    ],
+    "Montessori": [
+      "montessori"
+    ],
+    "Homeschool": [
+      "homeschool"
+    ],
+    "General": [
+      "international curriculum"
+    ],
+    "Unknown": []
+  },
+  "subjects": {
+    "english": [
+      "English",
+      "英语",
+      "英語",
+      "phonics",
+      "sight words",
+      "ESL",
+      "English learning"
+    ],
+    "chinese": [
+      "Chinese",
+      "语文",
+      "語文",
+      "汉字",
+      "漢字",
+      "pinyin",
+      "hanzi",
+      "Chinese language"
+    ],
+    "mathematics": [
+      "Mathematics",
+      "数学",
+      "數學",
+      "math",
+      "maths",
+      "arithmetic",
+      "algebra",
+      "geometry",
+      "matemáticas"
+    ],
+    "science": [
+      "Science",
+      "科学",
+      "科學",
+      "STEM",
+      "STEAM",
+      "astronomy",
+      "earth science"
+    ],
+    "physics": [
+      "Physics",
+      "物理",
+      "mechanics",
+      "optics"
+    ],
+    "chemistry": [
+      "Chemistry",
+      "化学",
+      "化學",
+      "periodic table",
+      "chemical reactions"
+    ],
+    "biology": [
+      "Biology",
+      "生物",
+      "ecology",
+      "botany",
+      "genetics"
+    ],
+    "history": [
+      "History",
+      "历史",
+      "歷史",
+      "world history"
+    ],
+    "geography": [
+      "Geography",
+      "地理",
+      "geography",
+      "geografía"
+    ],
+    "coding": [
+      "Coding",
+      "编程",
+      "編程",
+      "kids coding",
+      "Scratch",
+      "Blockly",
+      "programming for kids",
+      "coding for kids",
+      "儿童编程",
+      "兒童編程",
+      "编程",
+      "編程"
+    ],
+    "ai": [
+      "Artificial Intelligence",
+      "人工智能",
+      "machine learning for kids",
+      "AI literacy",
+      "AI tutor",
+      "AI教育",
+      "AI 教育"
+    ],
+    "art": [
+      "Art & Design",
+      "美术与设计",
+      "美術與設計",
+      "drawing",
+      "visual arts",
+      "art education",
+      "美术",
+      "美術"
+    ],
+    "music": [
+      "Music",
+      "音乐",
+      "音樂",
+      "music theory",
+      "music education",
+      "rhythm"
+    ],
+    "logic": [
+      "Logic & Thinking",
+      "逻辑与思维",
+      "邏輯與思維",
+      "sudoku",
+      "logic puzzle",
+      "逻辑",
+      "邏輯"
+    ],
+    "languages": [
+      "Languages",
+      "其他语言",
+      "其他語言",
+      "language learning",
+      "foreign language",
+      "French vocabulary",
+      "外语",
+      "外語"
+    ],
+    "life_skills": [
+      "Life Skills",
+      "生活与综合教育",
+      "生活與綜合教育",
+      "financial literacy",
+      "road safety",
+      "life skills",
+      "生活教育"
+    ],
+    "physical_education": [
+      "Physical Education",
+      "体育与运动",
+      "體育與運動",
+      "physical education",
+      "school sports",
+      "体育",
+      "體育"
+    ],
+    "general_education": [
+      "General Education",
+      "综合课程",
+      "綜合課程",
+      "homeschool",
+      "K-12",
+      "K12",
+      "school curriculum",
+      "open educational resources"
+    ],
+    "teaching": [
+      "Teaching Resources",
+      "教师资源",
+      "教師資源",
+      "lesson plan",
+      "worksheets",
+      "teaching resources",
+      "课堂活动",
+      "教案"
+    ],
+    "accessible_education": [
+      "Accessible Education",
+      "特殊与无障碍教育",
+      "特殊與無障礙教育",
+      "special education",
+      "assistive learning",
+      "dyslexia",
+      "无障碍学习",
+      "無障礙學習"
+    ]
+  },
+  "topics": {
+    "英语启蒙": [
+      "英语启蒙",
+      "英語啓蒙"
+    ],
+    "自然拼读 Phonics": [
+      "自然拼读 Phonics",
+      "自然拼讀 Phonics",
+      "phonics",
+      "自然拼读",
+      "自然拼讀"
+    ],
+    "字母认知": [
+      "字母认知",
+      "字母認知"
+    ],
+    "音标": [
+      "音标",
+      "音標"
+    ],
+    "高频词 Sight Words": [
+      "高频词 Sight Words",
+      "高頻詞 Sight Words",
+      "高频词",
+      "高頻詞"
+    ],
+    "基础词汇": [
+      "基础词汇",
+      "基礎詞彙",
+      "vocabulary"
+    ],
+    "英语听力": [
+      "英语听力",
+      "英語聽力",
+      "English listening",
+      "listening comprehension"
+    ],
+    "英语口语": [
+      "英语口语",
+      "英語口語"
+    ],
+    "英语发音": [
+      "英语发音",
+      "英語發音",
+      "pronunciation"
+    ],
+    "英语跟读": [
+      "英语跟读",
+      "英語跟讀"
+    ],
+    "英语语法": [
+      "英语语法",
+      "英語語法"
+    ],
+    "英语阅读": [
+      "英语阅读",
+      "英語閱讀"
+    ],
+    "英语写作": [
+      "英语写作",
+      "英語寫作"
+    ],
+    "英语绘本": [
+      "英语绘本",
+      "英語繪本"
+    ],
+    "英语故事": [
+      "英语故事",
+      "英語故事"
+    ],
+    "ESL": [
+      "ESL"
+    ],
+    "EFL": [
+      "EFL"
+    ],
+    "英语互动游戏": [
+      "英语互动游戏",
+      "英語互動遊戲"
+    ],
+    "英语分级阅读": [
+      "英语分级阅读",
+      "英語分級閱讀"
+    ],
+    "汉语拼音": [
+      "汉语拼音",
+      "漢語拼音",
+      "pinyin"
+    ],
+    "汉字认知": [
+      "汉字认知",
+      "漢字認知",
+      "汉字识字",
+      "漢字識字",
+      "hanzi"
+    ],
+    "汉字笔顺": [
+      "汉字笔顺",
+      "漢字筆順"
+    ],
+    "汉字书写": [
+      "汉字书写",
+      "漢字書寫"
+    ],
+    "识字训练": [
+      "识字训练",
+      "識字訓練"
+    ],
+    "词语学习": [
+      "词语学习",
+      "詞語學習"
+    ],
+    "成语": [
+      "成语",
+      "成語"
+    ],
+    "古诗词": [
+      "古诗词",
+      "古詩詞"
+    ],
+    "文言文": [
+      "文言文"
+    ],
+    "阅读理解": [
+      "阅读理解",
+      "閱讀理解"
+    ],
+    "作文": [
+      "作文"
+    ],
+    "普通话": [
+      "普通话",
+      "普通話"
+    ],
+    "朗读": [
+      "朗读",
+      "朗讀"
+    ],
+    "中国传统文化": [
+      "中国传统文化",
+      "中國傳統文化"
+    ],
+    "国学启蒙": [
+      "国学启蒙",
+      "國學啓蒙"
+    ],
+    "数字认知": [
+      "数字认知",
+      "數字認知"
+    ],
+    "数量比较": [
+      "数量比较",
+      "數量比較"
+    ],
+    "5以内加减法": [
+      "5以内加减法",
+      "5以內加減法",
+      "addition within 5",
+      "addition and subtraction within 5",
+      "sums to 5"
+    ],
+    "10以内加减法": [
+      "10以内加减法",
+      "10以內加減法",
+      "addition within 10",
+      "addition and subtraction within 10",
+      "sums to 10"
+    ],
+    "20以内加减法": [
+      "20以内加减法",
+      "20以內加減法",
+      "addition within 20",
+      "addition and subtraction within 20",
+      "sums to 20"
+    ],
+    "100以内加减法": [
+      "100以内加减法",
+      "100以內加減法",
+      "addition within 100",
+      "addition and subtraction within 100",
+      "sums to 100"
+    ],
+    "口算训练": [
+      "口算训练",
+      "口算訓練",
+      "mental arithmetic"
+    ],
+    "乘法口诀": [
+      "乘法口诀",
+      "乘法口訣"
+    ],
+    "乘除法": [
+      "乘除法"
+    ],
+    "分数": [
+      "分数",
+      "分數",
+      "fractions"
+    ],
+    "小数": [
+      "小数",
+      "小數"
+    ],
+    "百分数": [
+      "百分数",
+      "百分數"
+    ],
+    "应用题": [
+      "应用题",
+      "應用題"
+    ],
+    "数学思维": [
+      "数学思维",
+      "數學思維"
+    ],
+    "几何": [
+      "几何",
+      "幾何",
+      "geometry"
+    ],
+    "代数": [
+      "代数",
+      "代數",
+      "algebra"
+    ],
+    "函数": [
+      "函数",
+      "函數",
+      "functions",
+      "linear functions"
+    ],
+    "三角函数": [
+      "三角函数",
+      "三角函數"
+    ],
+    "概率": [
+      "概率"
+    ],
+    "统计": [
+      "统计",
+      "統計"
+    ],
+    "微积分启蒙": [
+      "微积分启蒙",
+      "微積分啓蒙"
+    ],
+    "数学竞赛": [
+      "数学竞赛",
+      "數學競賽"
+    ],
+    "数学可视化": [
+      "数学可视化",
+      "數學可視化"
+    ],
+    "数学互动游戏": [
+      "数学互动游戏",
+      "數學互動遊戲",
+      "math games"
+    ],
+    "自然科学": [
+      "自然科学",
+      "自然科學"
+    ],
+    "科学启蒙": [
+      "科学启蒙",
+      "科學啓蒙"
+    ],
+    "科普知识": [
+      "科普知识",
+      "科普知識"
+    ],
+    "天文": [
+      "天文"
+    ],
+    "地球科学": [
+      "地球科学",
+      "地球科學"
+    ],
+    "环境科学": [
+      "环境科学",
+      "環境科學"
+    ],
+    "科学实验": [
+      "科学实验",
+      "科學實驗"
+    ],
+    "STEM": [
+      "STEM"
+    ],
+    "STEAM": [
+      "STEAM"
+    ],
+    "科学模拟": [
+      "科学模拟",
+      "科學模擬"
+    ],
+    "力学": [
+      "力学",
+      "力學"
+    ],
+    "声学": [
+      "声学",
+      "聲學"
+    ],
+    "光学": [
+      "光学",
+      "光學"
+    ],
+    "热学": [
+      "热学",
+      "熱學"
+    ],
+    "电学": [
+      "电学",
+      "電學"
+    ],
+    "磁学": [
+      "磁学",
+      "磁學"
+    ],
+    "能量": [
+      "能量"
+    ],
+    "物理公式": [
+      "物理公式"
+    ],
+    "物理实验": [
+      "物理实验",
+      "物理實驗",
+      "physics experiment",
+      "physics lab"
+    ],
+    "物理可视化": [
+      "物理可视化",
+      "物理可視化"
+    ],
+    "物理模拟": [
+      "物理模拟",
+      "物理模擬",
+      "physics simulation"
+    ],
+    "化学启蒙": [
+      "化学启蒙",
+      "化學啓蒙"
+    ],
+    "元素周期表": [
+      "元素周期表",
+      "元素週期表",
+      "periodic table"
+    ],
+    "原子": [
+      "原子"
+    ],
+    "分子": [
+      "分子"
+    ],
+    "化学反应": [
+      "化学反应",
+      "化學反應"
+    ],
+    "化学方程式": [
+      "化学方程式",
+      "化學方程式"
+    ],
+    "化学实验": [
+      "化学实验",
+      "化學實驗"
+    ],
+    "化学结构": [
+      "化学结构",
+      "化學結構"
+    ],
+    "化学模拟": [
+      "化学模拟",
+      "化學模擬"
+    ],
+    "动物": [
+      "动物",
+      "動物"
+    ],
+    "植物": [
+      "植物"
+    ],
+    "人体": [
+      "人体",
+      "人體"
+    ],
+    "细胞": [
+      "细胞",
+      "細胞"
+    ],
+    "遗传": [
+      "遗传",
+      "遺傳"
+    ],
+    "微生物": [
+      "微生物"
+    ],
+    "生态系统": [
+      "生态系统",
+      "生態系統"
+    ],
+    "生物实验": [
+      "生物实验",
+      "生物實驗"
+    ],
+    "中国历史": [
+      "中国历史",
+      "中國歷史"
+    ],
+    "世界历史": [
+      "世界历史",
+      "世界歷史"
+    ],
+    "历史人物": [
+      "历史人物",
+      "歷史人物"
+    ],
+    "历史事件": [
+      "历史事件",
+      "歷史事件"
+    ],
+    "历史时间轴": [
+      "历史时间轴",
+      "歷史時間軸"
+    ],
+    "历史地图": [
+      "历史地图",
+      "歷史地圖"
+    ],
+    "文明发展": [
+      "文明发展",
+      "文明發展"
+    ],
+    "中国地理": [
+      "中国地理",
+      "中國地理"
+    ],
+    "世界地理": [
+      "世界地理"
+    ],
+    "国家与地区": [
+      "国家与地区",
+      "國家與地區"
+    ],
+    "地图认知": [
+      "地图认知",
+      "地圖認知"
+    ],
+    "地球": [
+      "地球"
+    ],
+    "气候": [
+      "气候",
+      "氣候"
+    ],
+    "地形": [
+      "地形"
+    ],
+    "地理可视化": [
+      "地理可视化",
+      "地理可視化"
+    ],
+    "Scratch": [
+      "Scratch"
+    ],
+    "Blockly": [
+      "Blockly"
+    ],
+    "Python": [
+      "Python"
+    ],
+    "JavaScript": [
+      "JavaScript"
+    ],
+    "HTML": [
+      "HTML"
+    ],
+    "CSS": [
+      "CSS"
+    ],
+    "算法启蒙": [
+      "算法启蒙",
+      "算法啓蒙"
+    ],
+    "计算机基础": [
+      "计算机基础",
+      "計算機基礎"
+    ],
+    "游戏编程": [
+      "游戏编程",
+      "遊戲編程"
+    ],
+    "儿童编程": [
+      "儿童编程",
+      "兒童編程",
+      "coding for kids"
+    ],
+    "机器人编程": [
+      "机器人编程",
+      "機器人編程"
+    ],
+    "AI启蒙": [
+      "AI启蒙",
+      "AI啓蒙"
+    ],
+    "AI基础知识": [
+      "AI基础知识",
+      "AI基礎知識"
+    ],
+    "机器学习启蒙": [
+      "机器学习启蒙",
+      "機器學習啓蒙"
+    ],
+    "AI创意工具": [
+      "AI创意工具",
+      "AI創意工具"
+    ],
+    "AI学习助手": [
+      "AI学习助手",
+      "AI學習助手"
+    ],
+    "AI教育 Skills": [
+      "AI教育 Skills",
+      "AI教育",
+      "AI教育"
+    ],
+    "AI机器人": [
+      "AI机器人",
+      "AI機器人"
+    ],
+    "AI素养": [
+      "AI素养",
+      "AI素養"
+    ],
+    "AI安全教育": [
+      "AI安全教育"
+    ],
+    "绘画": [
+      "绘画",
+      "繪畫",
+      "drawing"
+    ],
+    "色彩": [
+      "色彩"
+    ],
+    "手工": [
+      "手工"
+    ],
+    "创意设计": [
+      "创意设计",
+      "創意設計"
+    ],
+    "平面设计启蒙": [
+      "平面设计启蒙",
+      "平面設計啓蒙"
+    ],
+    "美术欣赏": [
+      "美术欣赏",
+      "美術欣賞"
+    ],
+    "数字艺术": [
+      "数字艺术",
+      "數字藝術"
+    ],
+    "摄影启蒙": [
+      "摄影启蒙",
+      "攝影啓蒙"
+    ],
+    "视觉艺术": [
+      "视觉艺术",
+      "視覺藝術"
+    ],
+    "音乐启蒙": [
+      "音乐启蒙",
+      "音樂啓蒙"
+    ],
+    "乐理": [
+      "乐理",
+      "樂理"
+    ],
+    "识谱": [
+      "识谱",
+      "識譜"
+    ],
+    "节奏": [
+      "节奏",
+      "節奏",
+      "rhythm"
+    ],
+    "钢琴": [
+      "钢琴",
+      "鋼琴"
+    ],
+    "吉他": [
+      "吉他"
+    ],
+    "乐器学习": [
+      "乐器学习",
+      "樂器學習"
+    ],
+    "音乐互动工具": [
+      "音乐互动工具",
+      "音樂互動工具"
+    ],
+    "逻辑推理": [
+      "逻辑推理",
+      "邏輯推理"
+    ],
+    "益智游戏": [
+      "益智游戏",
+      "益智遊戲"
+    ],
+    "数独": [
+      "数独",
+      "數獨",
+      "sudoku"
+    ],
+    "拼图": [
+      "拼图",
+      "拼圖"
+    ],
+    "记忆训练": [
+      "记忆训练",
+      "記憶訓練"
+    ],
+    "空间思维": [
+      "空间思维",
+      "空間思維"
+    ],
+    "专注力练习": [
+      "专注力练习",
+      "專注力練習"
+    ],
+    "批判性思维": [
+      "批判性思维",
+      "批判性思維"
+    ],
+    "创造性思维": [
+      "创造性思维",
+      "創造性思維"
+    ],
+    "日语": [
+      "日语",
+      "日語"
+    ],
+    "韩语": [
+      "韩语",
+      "韓語"
+    ],
+    "法语": [
+      "法语",
+      "法語"
+    ],
+    "德语": [
+      "德语",
+      "德語"
+    ],
+    "西班牙语": [
+      "西班牙语",
+      "西班牙語"
+    ],
+    "俄语": [
+      "俄语",
+      "俄語"
+    ],
+    "阿拉伯语": [
+      "阿拉伯语",
+      "阿拉伯語"
+    ],
+    "葡萄牙语": [
+      "葡萄牙语",
+      "葡萄牙語"
+    ],
+    "其他语言": [
+      "其他语言",
+      "其他語言"
+    ],
+    "时间管理": [
+      "时间管理",
+      "時間管理"
+    ],
+    "生活常识": [
+      "生活常识",
+      "生活常識"
+    ],
+    "安全教育": [
+      "安全教育"
+    ],
+    "财商启蒙": [
+      "财商启蒙",
+      "財商啓蒙"
+    ],
+    "环境保护": [
+      "环境保护",
+      "環境保護"
+    ],
+    "社交能力": [
+      "社交能力"
+    ],
+    "情绪认知": [
+      "情绪认知",
+      "情緒認知"
+    ],
+    "健康知识": [
+      "健康知识",
+      "健康知識"
+    ],
+    "交通安全": [
+      "交通安全"
+    ],
+    "网络安全": [
+      "网络安全",
+      "網絡安全"
+    ],
+    "媒介素养": [
+      "媒介素养",
+      "媒介素養"
+    ],
+    "体育知识": [
+      "体育知识",
+      "體育知識"
+    ],
+    "运动启蒙": [
+      "运动启蒙",
+      "運動啓蒙"
+    ],
+    "儿童运动": [
+      "儿童运动",
+      "兒童運動"
+    ],
+    "体育教学资源": [
+      "体育教学资源",
+      "體育教學資源"
+    ],
+    "运动科学": [
+      "运动科学",
+      "運動科學"
+    ],
+    "综合教材": [
+      "综合教材",
+      "綜合教材"
+    ],
+    "全学科课程": [
+      "全学科课程",
+      "全學科課程"
+    ],
+    "家庭教育": [
+      "家庭教育"
+    ],
+    "Homeschool": [
+      "Homeschool"
+    ],
+    "K-12教育": [
+      "K-12教育"
+    ],
+    "开放教育资源 OER": [
+      "开放教育资源 OER",
+      "開放教育資源 OER",
+      "开放教育资源",
+      "開放教育資源"
+    ],
+    "国际教育课程": [
+      "国际教育课程",
+      "國際教育課程"
+    ],
+    "教案": [
+      "教案"
+    ],
+    "教学课件": [
+      "教学课件",
+      "教學課件"
+    ],
+    "课堂活动": [
+      "课堂活动",
+      "課堂活動"
+    ],
+    "试卷": [
+      "试卷",
+      "試卷"
+    ],
+    "题库": [
+      "题库",
+      "題庫"
+    ],
+    "教学管理工具": [
+      "教学管理工具",
+      "教學管理工具"
+    ],
+    "教学评价": [
+      "教学评价",
+      "教學評價"
+    ],
+    "课程设计": [
+      "课程设计",
+      "課程設計"
+    ],
+    "教师AI助手": [
+      "教师AI助手",
+      "教師AI助手"
+    ],
+    "无障碍学习": [
+      "无障碍学习",
+      "無障礙學習"
+    ],
+    "阅读辅助": [
+      "阅读辅助",
+      "閱讀輔助"
+    ],
+    "语音辅助": [
+      "语音辅助",
+      "語音輔助"
+    ],
+    "听觉辅助": [
+      "听觉辅助",
+      "聽覺輔助"
+    ],
+    "视觉辅助": [
+      "视觉辅助",
+      "視覺輔助"
+    ],
+    "个性化学习辅助": [
+      "个性化学习辅助",
+      "個性化學習輔助"
+    ],
+    "特殊教育教学资源": [
+      "特殊教育教学资源",
+      "特殊教育教學資源"
+    ]
+  },
+  "topic_subjects": {
+    "英语启蒙": "english",
+    "自然拼读 Phonics": "english",
+    "字母认知": "english",
+    "音标": "english",
+    "高频词 Sight Words": "english",
+    "基础词汇": "english",
+    "英语听力": "english",
+    "英语口语": "english",
+    "英语发音": "english",
+    "英语跟读": "english",
+    "英语语法": "english",
+    "英语阅读": "english",
+    "英语写作": "english",
+    "英语绘本": "english",
+    "英语故事": "english",
+    "ESL": "english",
+    "EFL": "english",
+    "英语互动游戏": "english",
+    "英语分级阅读": "english",
+    "汉语拼音": "chinese",
+    "汉字认知": "chinese",
+    "汉字笔顺": "chinese",
+    "汉字书写": "chinese",
+    "识字训练": "chinese",
+    "词语学习": "chinese",
+    "成语": "chinese",
+    "古诗词": "chinese",
+    "文言文": "chinese",
+    "阅读理解": "chinese",
+    "作文": "chinese",
+    "普通话": "chinese",
+    "朗读": "chinese",
+    "中国传统文化": "chinese",
+    "国学启蒙": "chinese",
+    "数字认知": "mathematics",
+    "数量比较": "mathematics",
+    "5以内加减法": "mathematics",
+    "10以内加减法": "mathematics",
+    "20以内加减法": "mathematics",
+    "100以内加减法": "mathematics",
+    "口算训练": "mathematics",
+    "乘法口诀": "mathematics",
+    "乘除法": "mathematics",
+    "分数": "mathematics",
+    "小数": "mathematics",
+    "百分数": "mathematics",
+    "应用题": "mathematics",
+    "数学思维": "mathematics",
+    "几何": "mathematics",
+    "代数": "mathematics",
+    "函数": "mathematics",
+    "三角函数": "mathematics",
+    "概率": "mathematics",
+    "统计": "mathematics",
+    "微积分启蒙": "mathematics",
+    "数学竞赛": "mathematics",
+    "数学可视化": "mathematics",
+    "数学互动游戏": "mathematics",
+    "自然科学": "science",
+    "科学启蒙": "science",
+    "科普知识": "science",
+    "天文": "science",
+    "地球科学": "science",
+    "环境科学": "science",
+    "科学实验": "science",
+    "STEM": "science",
+    "STEAM": "science",
+    "科学模拟": "science",
+    "力学": "physics",
+    "声学": "physics",
+    "光学": "physics",
+    "热学": "physics",
+    "电学": "physics",
+    "磁学": "physics",
+    "能量": "physics",
+    "物理公式": "physics",
+    "物理实验": "physics",
+    "物理可视化": "physics",
+    "物理模拟": "physics",
+    "化学启蒙": "chemistry",
+    "元素周期表": "chemistry",
+    "原子": "chemistry",
+    "分子": "chemistry",
+    "化学反应": "chemistry",
+    "化学方程式": "chemistry",
+    "化学实验": "chemistry",
+    "化学结构": "chemistry",
+    "化学模拟": "chemistry",
+    "动物": "biology",
+    "植物": "biology",
+    "人体": "biology",
+    "细胞": "biology",
+    "遗传": "biology",
+    "微生物": "biology",
+    "生态系统": "biology",
+    "生物实验": "biology",
+    "中国历史": "history",
+    "世界历史": "history",
+    "历史人物": "history",
+    "历史事件": "history",
+    "历史时间轴": "history",
+    "历史地图": "history",
+    "文明发展": "history",
+    "中国地理": "geography",
+    "世界地理": "geography",
+    "国家与地区": "geography",
+    "地图认知": "geography",
+    "地球": "geography",
+    "气候": "geography",
+    "地形": "geography",
+    "地理可视化": "geography",
+    "Scratch": "coding",
+    "Blockly": "coding",
+    "Python": "coding",
+    "JavaScript": "coding",
+    "HTML": "coding",
+    "CSS": "coding",
+    "算法启蒙": "coding",
+    "计算机基础": "coding",
+    "游戏编程": "coding",
+    "儿童编程": "coding",
+    "机器人编程": "coding",
+    "AI启蒙": "ai",
+    "AI基础知识": "ai",
+    "机器学习启蒙": "ai",
+    "AI创意工具": "ai",
+    "AI学习助手": "ai",
+    "AI教育 Skills": "ai",
+    "AI机器人": "ai",
+    "AI素养": "ai",
+    "AI安全教育": "ai",
+    "绘画": "art",
+    "色彩": "art",
+    "手工": "art",
+    "创意设计": "art",
+    "平面设计启蒙": "art",
+    "美术欣赏": "art",
+    "数字艺术": "art",
+    "摄影启蒙": "art",
+    "视觉艺术": "art",
+    "音乐启蒙": "music",
+    "乐理": "music",
+    "识谱": "music",
+    "节奏": "music",
+    "钢琴": "music",
+    "吉他": "music",
+    "乐器学习": "music",
+    "音乐互动工具": "music",
+    "逻辑推理": "logic",
+    "益智游戏": "logic",
+    "数独": "logic",
+    "拼图": "logic",
+    "记忆训练": "logic",
+    "空间思维": "logic",
+    "专注力练习": "logic",
+    "批判性思维": "logic",
+    "创造性思维": "logic",
+    "日语": "languages",
+    "韩语": "languages",
+    "法语": "languages",
+    "德语": "languages",
+    "西班牙语": "languages",
+    "俄语": "languages",
+    "阿拉伯语": "languages",
+    "葡萄牙语": "languages",
+    "其他语言": "languages",
+    "时间管理": "life_skills",
+    "生活常识": "life_skills",
+    "安全教育": "life_skills",
+    "财商启蒙": "life_skills",
+    "环境保护": "life_skills",
+    "社交能力": "life_skills",
+    "情绪认知": "life_skills",
+    "健康知识": "life_skills",
+    "交通安全": "life_skills",
+    "网络安全": "life_skills",
+    "媒介素养": "life_skills",
+    "体育知识": "physical_education",
+    "运动启蒙": "physical_education",
+    "儿童运动": "physical_education",
+    "体育教学资源": "physical_education",
+    "运动科学": "physical_education",
+    "综合教材": "general_education",
+    "全学科课程": "general_education",
+    "家庭教育": "general_education",
+    "Homeschool": "general_education",
+    "K-12教育": "general_education",
+    "开放教育资源 OER": "general_education",
+    "国际教育课程": "general_education",
+    "教案": "teaching",
+    "教学课件": "teaching",
+    "课堂活动": "teaching",
+    "试卷": "teaching",
+    "题库": "teaching",
+    "教学管理工具": "teaching",
+    "教学评价": "teaching",
+    "课程设计": "teaching",
+    "教师AI助手": "teaching",
+    "无障碍学习": "accessible_education",
+    "阅读辅助": "accessible_education",
+    "语音辅助": "accessible_education",
+    "听觉辅助": "accessible_education",
+    "视觉辅助": "accessible_education",
+    "个性化学习辅助": "accessible_education",
+    "特殊教育教学资源": "accessible_education"
+  },
+  "content_languages": {
+    "zh": [
+      "中文资源",
+      "中文資源",
+      "Chinese-language"
+    ],
+    "en": [
+      "英文资源",
+      "英文資源",
+      "English-language"
+    ]
+  }
+}

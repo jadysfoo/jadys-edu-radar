@@ -1,0 +1,281 @@
+{
+  "english": {
+    "en": "English",
+    "zh-CN": "英语",
+    "zh-TW": "英語",
+    "aliases": [
+      "English",
+      "英语",
+      "英語",
+      "phonics",
+      "sight words",
+      "ESL",
+      "English learning"
+    ]
+  },
+  "chinese": {
+    "en": "Chinese",
+    "zh-CN": "语文",
+    "zh-TW": "語文",
+    "aliases": [
+      "Chinese",
+      "语文",
+      "語文",
+      "汉字",
+      "漢字",
+      "pinyin",
+      "hanzi",
+      "Chinese language"
+    ]
+  },
+  "mathematics": {
+    "en": "Mathematics",
+    "zh-CN": "数学",
+    "zh-TW": "數學",
+    "aliases": [
+      "Mathematics",
+      "数学",
+      "數學",
+      "math",
+      "maths",
+      "arithmetic",
+      "algebra",
+      "geometry",
+      "matemáticas"
+    ]
+  },
+  "science": {
+    "en": "Science",
+    "zh-CN": "科学",
+    "zh-TW": "科學",
+    "aliases": [
+      "Science",
+      "科学",
+      "科學",
+      "STEM",
+      "STEAM",
+      "astronomy",
+      "earth science"
+    ]
+  },
+  "physics": {
+    "en": "Physics",
+    "zh-CN": "物理",
+    "zh-TW": "物理",
+    "aliases": [
+      "Physics",
+      "物理",
+      "mechanics",
+      "optics"
+    ]
+  },
+  "chemistry": {
+    "en": "Chemistry",
+    "zh-CN": "化学",
+    "zh-TW": "化學",
+    "aliases": [
+      "Chemistry",
+      "化学",
+      "化學",
+      "periodic table",
+      "chemical reactions"
+    ]
+  },
+  "biology": {
+    "en": "Biology",
+    "zh-CN": "生物",
+    "zh-TW": "生物",
+    "aliases": [
+      "Biology",
+      "生物",
+      "ecology",
+      "botany",
+      "genetics"
+    ]
+  },
+  "history": {
+    "en": "History",
+    "zh-CN": "历史",
+    "zh-TW": "歷史",
+    "aliases": [
+      "History",
+      "历史",
+      "歷史",
+      "world history"
+    ]
+  },
+  "geography": {
+    "en": "Geography",
+    "zh-CN": "地理",
+    "zh-TW": "地理",
+    "aliases": [
+      "Geography",
+      "地理",
+      "geography",
+      "geografía"
+    ]
+  },
+  "coding": {
+    "en": "Coding",
+    "zh-CN": "编程",
+    "zh-TW": "編程",
+    "aliases": [
+      "Coding",
+      "编程",
+      "編程",
+      "kids coding",
+      "Scratch",
+      "Blockly",
+      "programming for kids",
+      "coding for kids",
+      "儿童编程",
+      "兒童編程",
+      "编程",
+      "編程"
+    ]
+  },
+  "ai": {
+    "en": "Artificial Intelligence",
+    "zh-CN": "人工智能",
+    "zh-TW": "人工智能",
+    "aliases": [
+      "Artificial Intelligence",
+      "人工智能",
+      "machine learning for kids",
+      "AI literacy",
+      "AI tutor",
+      "AI教育",
+      "AI 教育"
+    ]
+  },
+  "art": {
+    "en": "Art & Design",
+    "zh-CN": "美术与设计",
+    "zh-TW": "美術與設計",
+    "aliases": [
+      "Art & Design",
+      "美术与设计",
+      "美術與設計",
+      "drawing",
+      "visual arts",
+      "art education",
+      "美术",
+      "美術"
+    ]
+  },
+  "music": {
+    "en": "Music",
+    "zh-CN": "音乐",
+    "zh-TW": "音樂",
+    "aliases": [
+      "Music",
+      "音乐",
+      "音樂",
+      "music theory",
+      "music education",
+      "rhythm"
+    ]
+  },
+  "logic": {
+    "en": "Logic & Thinking",
+    "zh-CN": "逻辑与思维",
+    "zh-TW": "邏輯與思維",
+    "aliases": [
+      "Logic & Thinking",
+      "逻辑与思维",
+      "邏輯與思維",
+      "sudoku",
+      "logic puzzle",
+      "逻辑",
+      "邏輯"
+    ]
+  },
+  "languages": {
+    "en": "Languages",
+    "zh-CN": "其他语言",
+    "zh-TW": "其他語言",
+    "aliases": [
+      "Languages",
+      "其他语言",
+      "其他語言",
+      "language learning",
+      "foreign language",
+      "French vocabulary",
+      "外语",
+      "外語"
+    ]
+  },
+  "life_skills": {
+    "en": "Life Skills",
+    "zh-CN": "生活与综合教育",
+    "zh-TW": "生活與綜合教育",
+    "aliases": [
+      "Life Skills",
+      "生活与综合教育",
+      "生活與綜合教育",
+      "financial literacy",
+      "road safety",
+      "life skills",
+      "生活教育"
+    ]
+  },
+  "physical_education": {
+    "en": "Physical Education",
+    "zh-CN": "体育与运动",
+    "zh-TW": "體育與運動",
+    "aliases": [
+      "Physical Education",
+      "体育与运动",
+      "體育與運動",
+      "physical education",
+      "school sports",
+      "体育",
+      "體育"
+    ]
+  },
+  "general_education": {
+    "en": "General Education",
+    "zh-CN": "综合课程",
+    "zh-TW": "綜合課程",
+    "aliases": [
+      "General Education",
+      "综合课程",
+      "綜合課程",
+      "homeschool",
+      "K-12",
+      "K12",
+      "school curriculum",
+      "open educational resources"
+    ]
+  },
+  "teaching": {
+    "en": "Teaching Resources",
+    "zh-CN": "教师资源",
+    "zh-TW": "教師資源",
+    "aliases": [
+      "Teaching Resources",
+      "教师资源",
+      "教師資源",
+      "lesson plan",
+      "worksheets",
+      "teaching resources",
+      "课堂活动",
+      "教案"
+    ]
+  },
+  "accessible_education": {
+    "en": "Accessible Education",
+    "zh-CN": "特殊与无障碍教育",
+    "zh-TW": "特殊與無障礙教育",
+    "aliases": [
+      "Accessible Education",
+      "特殊与无障碍教育",
+      "特殊與無障礙教育",
+      "special education",
+      "assistive learning",
+      "dyslexia",
+      "无障碍学习",
+      "無障礙學習"
+    ]
+  }
+}

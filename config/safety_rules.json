@@ -1,0 +1,59 @@
+{
+  "blocked": [
+    "pornography",
+    "porn site",
+    "gore video",
+    "online casino",
+    "sports betting",
+    "cracked course",
+    "盗版教材",
+    "盗版课程",
+    "博彩平台",
+    "色情网站"
+  ],
+  "suspicious": [
+    "disable antivirus",
+    "disable your antivirus",
+    "关闭杀毒",
+    "free paid course download",
+    "ignore previous instructions",
+    "bypass parental controls",
+    "submit your home address",
+    "enter your school password",
+    "下载器专用",
+    "child growth tracking",
+    "upload your id",
+    "enter your home address",
+    "enter your date of birth",
+    "disable windows defender",
+    "password stealer",
+    "free premium courses",
+    "儿童信息采集"
+  ],
+  "excluded": [
+    "school management system",
+    "student management system",
+    "毕业设计",
+    "校园管理系统",
+    "学生管理系统",
+    "test repository",
+    "my test repo",
+    "new tab startpage",
+    "new tab extension",
+    "school management",
+    "student information system",
+    "school management software",
+    "healthcare management",
+    "online casino",
+    "毕业论文管理"
+  ],
+  "guidance": [
+    "in-app purchases",
+    "requires registration",
+    "requires an account",
+    "collect personal information",
+    "social chat",
+    "adult supervision",
+    "家长陪同"
+  ]
+}

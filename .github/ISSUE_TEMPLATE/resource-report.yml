@@ -1,0 +1,24 @@
+name: Report a catalog resource
+description: Report a catalog resource using public information only.
+body:
+  - type: markdown
+    attributes:
+      value: "Please omit personal information and secrets. Maintainers check suggestions before inclusion."
+  - type: input
+    id: field_1
+    attributes:
+      label: "Resource URL"
+    validations:
+      required: true
+  - type: input
+    id: field_2
+    attributes:
+      label: "Category (classification, age, unavailable link, copyright, safety, privacy, other)"
+    validations:
+      required: true
+  - type: textarea
+    id: field_3
+    attributes:
+      label: "Public evidence and requested change"
+    validations:
+      required: false
