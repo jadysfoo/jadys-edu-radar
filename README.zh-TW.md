@@ -6,7 +6,7 @@
 
 ![MIT](https://img.shields.io/badge/license-MIT-blue) ![Stars](https://img.shields.io/github/stars/jadysfoo/jadys-edu-radar) [![Tests](https://github.com/jadysfoo/jadys-edu-radar/actions/workflows/tests.yml/badge.svg)](https://github.com/jadysfoo/jadys-edu-radar/actions/workflows/tests.yml) ![Agent Skills](https://img.shields.io/badge/Agent_Skills-edu--radar-teal) [![Daily updates](https://github.com/jadysfoo/jadys-edu-radar/actions/workflows/daily-scan.yml/badge.svg)](https://github.com/jadysfoo/jadys-edu-radar/actions/workflows/daily-scan.yml)
 
-<!--snapshot-->已收錄 87 項有效資源 · 最近更新 2026-12-29T08:47:06Z<!--/snapshot-->
+<!--snapshot-->已收錄 441 項有效資源 · 最近更新 2027-01-01T01:51:07Z<!--/snapshot-->
 
 家長、教師和 AI Agent 可以查詢適合 3–18 歲學習者的資源，覆蓋學前、小學、初中和高中。GitHub 倉庫儲存公共目錄，**edu-radar** 技能負責自然語言搜尋、資源分析、個性化推薦、私人收藏、訂閱及學習計劃。瀏覽已有資源無需 Token、伺服器或付費 AI API。
 

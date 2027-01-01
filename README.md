@@ -6,7 +6,7 @@
 
 ![MIT](https://img.shields.io/badge/license-MIT-blue) ![Stars](https://img.shields.io/github/stars/jadysfoo/jadys-edu-radar) [![Tests](https://github.com/jadysfoo/jadys-edu-radar/actions/workflows/tests.yml/badge.svg)](https://github.com/jadysfoo/jadys-edu-radar/actions/workflows/tests.yml) ![Agent Skills](https://img.shields.io/badge/Agent_Skills-edu--radar-teal) [![Daily updates](https://github.com/jadysfoo/jadys-edu-radar/actions/workflows/daily-scan.yml/badge.svg)](https://github.com/jadysfoo/jadys-edu-radar/actions/workflows/daily-scan.yml)
 
-<!--snapshot-->87 active resources · Updated 2026-12-29T08:47:06Z<!--/snapshot-->
+<!--snapshot-->441 active resources · Updated 2027-01-01T01:51:07Z<!--/snapshot-->
 
 Parents, teachers and agents can discover learning materials for ages 3–18, from preschool through high school. GitHub hosts the shared catalog, and the **edu-radar** skill provides natural-language search, evidence-based detail cards, recommendations, private collections, subscriptions and learning plans. Public browsing requires no token, paid AI API or server.
 
